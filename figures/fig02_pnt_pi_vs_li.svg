@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .sm { font-size: 10px; fill: #475569; }
+      .xs { font-size: 9px; fill: #64748b; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+
+  </defs>
+  <rect width="760" height="360" fill="#ffffff" rx="8"/>
+<text x="24" y="28" class="title">Prime Number Theorem: Exact &#960;(x) vs. x/ln(x) and Logarithmic Integral li(x)</text>
+<text x="24" y="45" class="sm">Left: counts up to x = 2,000. Right: relative ratio (estimate / &#960;(x)) from 10&#178; to 10&#8311; showing li(x) hugs &#960;(x) far tighter.</text>
+<rect x="66" y="70" width="300" height="225" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="216.0" y="88" text-anchor="middle" class="lbl">Counts up to x = 2,000</text>
+<line x1="66" y1="295.0" x2="366" y2="295.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="58" y="298.5" text-anchor="end" class="xs">0</text>
+<line x1="66" y1="230.7" x2="366" y2="230.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="58" y="234.2" text-anchor="end" class="xs">100</text>
+<line x1="66" y1="166.4" x2="366" y2="166.4" stroke="#e2e8f0" stroke-width="1"/>
+<text x="58" y="169.9" text-anchor="end" class="xs">200</text>
+<line x1="66" y1="102.1" x2="366" y2="102.1" stroke="#e2e8f0" stroke-width="1"/>
+<text x="58" y="105.6" text-anchor="end" class="xs">300</text>
+<line x1="66.0" y1="70" x2="66.0" y2="295" stroke="#e2e8f0" stroke-width="1"/>
+<text x="66.0" y="310" text-anchor="middle" class="xs">0</text>
+<line x1="141.0" y1="70" x2="141.0" y2="295" stroke="#e2e8f0" stroke-width="1"/>
+<text x="141.0" y="310" text-anchor="middle" class="xs">500</text>
+<line x1="216.0" y1="70" x2="216.0" y2="295" stroke="#e2e8f0" stroke-width="1"/>
+<text x="216.0" y="310" text-anchor="middle" class="xs">1,000</text>
+<line x1="291.0" y1="70" x2="291.0" y2="295" stroke="#e2e8f0" stroke-width="1"/>
+<text x="291.0" y="310" text-anchor="middle" class="xs">1,500</text>
+<line x1="366.0" y1="70" x2="366.0" y2="295" stroke="#e2e8f0" stroke-width="1"/>
+<text x="366.0" y="310" text-anchor="middle" class="xs">2,000</text>
+<polyline fill="none" stroke="#16a34a" stroke-width="2" stroke-dasharray="5,3" points="69.0,288.6 72.0,284.8 75.0,281.5 78.0,278.5 81.0,275.6 84.0,272.9 87.0,270.3 90.0,267.7 93.0,265.2 96.0,262.7 99.0,260.3 102.0,258.0 105.0,255.6 108.0,253.3 111.0,251.1 114.0,248.8 117.0,246.6 120.0,244.4 123.0,242.2 126.0,240.1 129.0,238.0 132.0,235.8 135.0,233.7 138.0,231.6 141.0,229.6 144.0,227.5 147.0,225.4 150.0,223.4 153.0,221.4 156.0,219.4 159.0,217.4 162.0,215.4 165.0,213.4 168.0,211.4 171.0,209.4 174.0,207.5 177.0,205.5 180.0,203.6 183.0,201.7 186.0,199.7 189.0,197.8 192.0,195.9 195.0,194.0 198.0,192.1 201.0,190.2 204.0,188.3 207.0,186.4 210.0,184.6 213.0,182.7 216.0,180.8 219.0,179.0 222.0,177.1 225.0,175.3 228.0,173.4 231.0,171.6 234.0,169.7 237.0,167.9 240.0,166.1 243.0,164.3 246.0,162.5 249.0,160.6 252.0,158.8 255.0,157.0 258.0,155.2 261.0,153.4 264.0,151.7 267.0,149.9 270.0,148.1 273.0,146.3 276.0,144.5 279.0,142.8 282.0,141.0 285.0,139.2 288.0,137.5 291.0,135.7 294.0,133.9 297.0,132.2 300.0,130.4 303.0,128.7 306.0,126.9 309.0,125.2 312.0,123.5 315.0,121.7 318.0,120.0 321.0,118.3 324.0,116.5 327.0,114.8 330.0,113.1 333.0,111.4 336.0,109.7 339.0,107.9 342.0,106.2 345.0,104.5 348.0,102.8 351.0,101.1 354.0,99.4 357.0,97.7 360.0,96.0 363.0,94.3 366.0,92.6"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.2" points="69.0,289.9 72.0,287.3 75.0,284.1 78.0,280.9 81.0,278.9 84.0,275.7 87.0,273.1 90.0,271.2 93.0,268.6 96.0,265.4 99.0,264.8 102.0,261.6 105.0,259.6 108.0,257.1 111.0,255.1 114.0,252.6 117.0,251.3 120.0,248.7 123.0,246.8 126.0,244.9 129.0,242.9 132.0,240.4 135.0,238.4 138.0,235.9 141.0,233.9 144.0,232.6 147.0,231.4 150.0,229.4 153.0,226.9 156.0,224.9 159.0,221.7 162.0,221.1 165.0,217.9 168.0,215.9 171.0,214.6 174.0,212.7 177.0,210.8 180.0,208.9 183.0,206.9 186.0,205.6 189.0,204.4 192.0,201.1 195.0,199.2 198.0,197.9 201.0,196.0 204.0,194.1 207.0,192.8 210.0,190.9 213.0,188.9 216.0,187.0 219.0,185.1 222.0,182.5 225.0,181.2 228.0,179.3 231.0,176.7 234.0,174.8 237.0,173.5 240.0,172.2 243.0,170.9 246.0,169.0 249.0,167.1 252.0,164.5 255.0,163.2 258.0,161.9 261.0,159.4 264.0,156.8 267.0,155.5 270.0,155.5 273.0,153.6 276.0,152.3 279.0,151.6 282.0,148.4 285.0,145.9 288.0,145.2 291.0,141.4 294.0,140.7 297.0,139.4 300.0,136.9 303.0,134.9 306.0,133.6 309.0,130.4 312.0,128.5 315.0,127.9 318.0,125.9 321.0,124.0 324.0,123.4 327.0,121.4 330.0,118.9 333.0,118.2 336.0,116.3 339.0,115.0 342.0,113.7 345.0,113.1 348.0,109.2 351.0,108.6 354.0,106.6 357.0,105.4 360.0,104.1 363.0,102.8 366.0,100.2"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="2,3" points="69.0,290.7 72.0,288.0 75.0,285.6 78.0,283.3 81.0,281.0 84.0,278.9 87.0,276.8 90.0,274.7 93.0,272.7 96.0,270.7 99.0,268.8 102.0,266.8 105.0,264.9 108.0,263.1 111.0,261.2 114.0,259.3 117.0,257.5 120.0,255.7 123.0,253.9 126.0,252.1 129.0,250.3 132.0,248.5 135.0,246.8 138.0,245.0 141.0,243.3 144.0,241.5 147.0,239.8 150.0,238.1 153.0,236.4 156.0,234.7 159.0,233.0 162.0,231.3 165.0,229.6 168.0,228.0 171.0,226.3 174.0,224.6 177.0,223.0 180.0,221.3 183.0,219.7 186.0,218.1 189.0,216.4 192.0,214.8 195.0,213.2 198.0,211.6 201.0,209.9 204.0,208.3 207.0,206.7 210.0,205.1 213.0,203.5 216.0,201.9 219.0,200.3 222.0,198.8 225.0,197.2 228.0,195.6 231.0,194.0 234.0,192.5 237.0,190.9 240.0,189.3 243.0,187.8 246.0,186.2 249.0,184.6 252.0,183.1 255.0,181.5 258.0,180.0 261.0,178.4 264.0,176.9 267.0,175.4 270.0,173.8 273.0,172.3 276.0,170.8 279.0,169.2 282.0,167.7 285.0,166.2 288.0,164.7 291.0,163.1 294.0,161.6 297.0,160.1 300.0,158.6 303.0,157.1 306.0,155.6 309.0,154.1 312.0,152.6 315.0,151.1 318.0,149.6 321.0,148.1 324.0,146.6 327.0,145.1 330.0,143.6 333.0,142.1 336.0,140.6 339.0,139.1 342.0,137.7 345.0,136.2 348.0,134.7 351.0,133.2 354.0,131.7 357.0,130.3 360.0,128.8 363.0,127.3 366.0,125.8"/>
+<text x="216.0" y="329" text-anchor="middle" class="sm">x (upper bound)</text>
+<text x="20" y="182.5" text-anchor="middle" class="sm" transform="rotate(-90 20 182.5)">Prime count</text>
+<rect x="434" y="70" width="302" height="225" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="585.0" y="88" text-anchor="middle" class="lbl">Ratio to Exact &#960;(x) (1.00 = Perfect)</text>
+<line x1="434" y1="265.3" x2="736" y2="265.3" stroke="#e2e8f0" stroke-width="1"/>
+<text x="428" y="268.8" text-anchor="end" class="xs">0.85</text>
+<line x1="434" y1="243.7" x2="736" y2="243.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="428" y="247.2" text-anchor="end" class="xs">0.90</text>
+<line x1="434" y1="222.0" x2="736" y2="222.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="428" y="225.5" text-anchor="end" class="xs">0.95</text>
+<line x1="434" y1="200.3" x2="736" y2="200.3" stroke="#475569" stroke-width="1.4"/>
+<text x="428" y="203.8" text-anchor="end" class="xs">1.00</text>
+<line x1="434" y1="178.7" x2="736" y2="178.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="428" y="182.2" text-anchor="end" class="xs">1.05</text>
+<line x1="434" y1="157.0" x2="736" y2="157.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="428" y="160.5" text-anchor="end" class="xs">1.10</text>
+<line x1="434" y1="135.3" x2="736" y2="135.3" stroke="#e2e8f0" stroke-width="1"/>
+<text x="428" y="138.8" text-anchor="end" class="xs">1.15</text>
+<line x1="434" y1="113.7" x2="736" y2="113.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="428" y="117.2" text-anchor="end" class="xs">1.20</text>
+<line x1="448.0" y1="92" x2="448.0" y2="295" stroke="#e2e8f0" stroke-width="1"/>
+<text x="448.0" y="310" text-anchor="middle" class="xs">10^2</text>
+<line x1="502.8" y1="92" x2="502.8" y2="295" stroke="#e2e8f0" stroke-width="1"/>
+<text x="502.8" y="310" text-anchor="middle" class="xs">10^3</text>
+<line x1="557.6" y1="92" x2="557.6" y2="295" stroke="#e2e8f0" stroke-width="1"/>
+<text x="557.6" y="310" text-anchor="middle" class="xs">10^4</text>
+<line x1="612.4" y1="92" x2="612.4" y2="295" stroke="#e2e8f0" stroke-width="1"/>
+<text x="612.4" y="310" text-anchor="middle" class="xs">10^5</text>
+<line x1="667.2" y1="92" x2="667.2" y2="295" stroke="#e2e8f0" stroke-width="1"/>
+<text x="667.2" y="310" text-anchor="middle" class="xs">10^6</text>
+<line x1="722.0" y1="92" x2="722.0" y2="295" stroke="#e2e8f0" stroke-width="1"/>
+<text x="722.0" y="310" text-anchor="middle" class="xs">10^7</text>
+<polyline fill="none" stroke="#16a34a" stroke-width="2.2" points="448.0,111.5 502.8,175.5 557.6,194.3 612.4,198.6 667.2,199.6 722.0,200.1"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.2" points="448.0,257.3 502.8,260.3 557.6,250.8 612.4,241.3 667.2,234.1 722.0,229.1"/>
+<circle cx="448.0" cy="111.5" r="3.5" fill="#16a34a"/>
+<circle cx="502.8" cy="175.5" r="3.5" fill="#16a34a"/>
+<circle cx="557.6" cy="194.3" r="3.5" fill="#16a34a"/>
+<circle cx="612.4" cy="198.6" r="3.5" fill="#16a34a"/>
+<circle cx="667.2" cy="199.6" r="3.5" fill="#16a34a"/>
+<circle cx="722.0" cy="200.1" r="3.5" fill="#16a34a"/>
+<circle cx="448.0" cy="257.3" r="3.5" fill="#dc2626"/>
+<circle cx="502.8" cy="260.3" r="3.5" fill="#dc2626"/>
+<circle cx="557.6" cy="250.8" r="3.5" fill="#dc2626"/>
+<circle cx="612.4" cy="241.3" r="3.5" fill="#dc2626"/>
+<circle cx="667.2" cy="234.1" r="3.5" fill="#dc2626"/>
+<circle cx="722.0" cy="229.1" r="3.5" fill="#dc2626"/>
+<text x="714.0" y="190.1" text-anchor="end" font-size="9.5" font-weight="700" fill="#16a34a">li(10^7)/&#960; = 1.0005</text>
+<text x="720.0" y="251.1" text-anchor="end" font-size="9.5" font-weight="700" fill="#dc2626">(x/ln x)/&#960; = 0.9336</text>
+<text x="585.0" y="329" text-anchor="middle" class="sm">x (log scale)</text>
+<line x1="150" y1="338" x2="178" y2="338" stroke="#2563eb" stroke-width="2.5"/>
+<text x="184" y="342" class="sm">Exact &#960;(x)</text>
+<line x1="278" y1="338" x2="306" y2="338" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="5,3"/>
+<text x="312" y="342" class="sm">li(x) (logarithmic integral)</text>
+<line x1="482" y1="338" x2="510" y2="338" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="2,3"/>
+<text x="516" y="342" class="sm">x / ln(x) (asymptotic rule of thumb)</text>
+</svg>

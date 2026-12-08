@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="365" viewBox="0 0 760 365" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .sm { font-size: 10px; fill: #475569; }
+      .xs { font-size: 9px; fill: #64748b; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+
+  </defs>
+  <rect width="760" height="365" fill="#ffffff" rx="8"/>
+<text x="24" y="28" class="title">Multiplying Giant Numbers: Why FFT &amp; IBDWT Make 41-Million-Digit Primes Possible</text>
+<text x="24" y="45" class="sm">Left: operation count vs. digit length (log-log scale). Right: one IBDWT squaring step modulo 2^p &#8722; 1.</text>
+<rect x="68" y="68" width="330" height="232" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="233.0" y="86" text-anchor="middle" class="lbl">Multiply Operations vs. Digits (n)</text>
+<line x1="80.0" y1="92" x2="80.0" y2="300" stroke="#e2e8f0" stroke-width="1"/>
+<text x="80.0" y="315" text-anchor="middle" class="xs">10^2</text>
+<line x1="131.0" y1="92" x2="131.0" y2="300" stroke="#e2e8f0" stroke-width="1"/>
+<text x="131.0" y="315" text-anchor="middle" class="xs">10^3</text>
+<line x1="182.0" y1="92" x2="182.0" y2="300" stroke="#e2e8f0" stroke-width="1"/>
+<text x="182.0" y="315" text-anchor="middle" class="xs">10^4</text>
+<line x1="233.0" y1="92" x2="233.0" y2="300" stroke="#e2e8f0" stroke-width="1"/>
+<text x="233.0" y="315" text-anchor="middle" class="xs">10^5</text>
+<line x1="284.0" y1="92" x2="284.0" y2="300" stroke="#e2e8f0" stroke-width="1"/>
+<text x="284.0" y="315" text-anchor="middle" class="xs">10^6</text>
+<line x1="335.0" y1="92" x2="335.0" y2="300" stroke="#e2e8f0" stroke-width="1"/>
+<text x="335.0" y="315" text-anchor="middle" class="xs">10^7</text>
+<line x1="386.0" y1="92" x2="386.0" y2="300" stroke="#e2e8f0" stroke-width="1"/>
+<text x="386.0" y="315" text-anchor="middle" class="xs">10^8</text>
+<line x1="68" y1="275.9" x2="398" y2="275.9" stroke="#e2e8f0" stroke-width="1"/>
+<text x="61" y="279.4" text-anchor="end" class="xs">10^4</text>
+<line x1="68" y1="247.6" x2="398" y2="247.6" stroke="#e2e8f0" stroke-width="1"/>
+<text x="61" y="251.1" text-anchor="end" class="xs">10^6</text>
+<line x1="68" y1="219.3" x2="398" y2="219.3" stroke="#e2e8f0" stroke-width="1"/>
+<text x="61" y="222.8" text-anchor="end" class="xs">10^8</text>
+<line x1="68" y1="191.0" x2="398" y2="191.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="61" y="194.5" text-anchor="end" class="xs">10^10</text>
+<line x1="68" y1="162.7" x2="398" y2="162.7" stroke="#e2e8f0" stroke-width="1"/>
+<text x="61" y="166.2" text-anchor="end" class="xs">10^12</text>
+<line x1="68" y1="134.4" x2="398" y2="134.4" stroke="#e2e8f0" stroke-width="1"/>
+<text x="61" y="137.9" text-anchor="end" class="xs">10^14</text>
+<line x1="68" y1="106.1" x2="398" y2="106.1" stroke="#e2e8f0" stroke-width="1"/>
+<text x="61" y="109.6" text-anchor="end" class="xs">10^16</text>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.3" points="80.0,275.9 85.1,273.0 90.2,270.2 95.3,267.4 100.4,264.5 105.5,261.7 110.6,258.9 115.7,256.1 120.8,253.2 125.9,250.4 131.0,247.6 136.1,244.7 141.2,241.9 146.3,239.1 151.4,236.3 156.5,233.4 161.6,230.6 166.7,227.8 171.8,224.9 176.9,222.1 182.0,219.3 187.1,216.5 192.2,213.6 197.3,210.8 202.4,208.0 207.5,205.1 212.6,202.3 217.7,199.5 222.8,196.7 227.9,193.8 233.0,191.0 238.1,188.2 243.2,185.3 248.3,182.5 253.4,179.7 258.5,176.9 263.6,174.0 268.7,171.2 273.8,168.4 278.9,165.5 284.0,162.7 289.1,159.9 294.2,157.1 299.3,154.2 304.4,151.4 309.5,148.6 314.6,145.7 319.7,142.9 324.8,140.1 329.9,137.3 335.0,134.4 340.1,131.6 345.2,128.8 350.3,125.9 355.4,123.1 360.5,120.3 365.6,117.5 370.7,114.6 375.8,111.8 380.9,109.0 386.0,106.1"/>
+<polyline fill="none" stroke="#d97706" stroke-width="2.3" points="80.0,287.6 85.1,285.4 90.2,283.1 95.3,280.9 100.4,278.6 105.5,276.4 110.6,274.1 115.7,271.9 120.8,269.7 125.9,267.4 131.0,265.2 136.1,262.9 141.2,260.7 146.3,258.5 151.4,256.2 156.5,254.0 161.6,251.7 166.7,249.5 171.8,247.2 176.9,245.0 182.0,242.8 187.1,240.5 192.2,238.3 197.3,236.0 202.4,233.8 207.5,231.6 212.6,229.3 217.7,227.1 222.8,224.8 227.9,222.6 233.0,220.3 238.1,218.1 243.2,215.9 248.3,213.6 253.4,211.4 258.5,209.1 263.6,206.9 268.7,204.7 273.8,202.4 278.9,200.2 284.0,197.9 289.1,195.7 294.2,193.4 299.3,191.2 304.4,189.0 309.5,186.7 314.6,184.5 319.7,182.2 324.8,180.0 329.9,177.8 335.0,175.5 340.1,173.3 345.2,171.0 350.3,168.8 355.4,166.5 360.5,164.3 365.6,162.1 370.7,159.8 375.8,157.6 380.9,155.3 386.0,153.1"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.5" points="80.0,281.5 85.1,279.8 90.2,278.1 95.3,276.4 100.4,274.7 105.5,273.1 110.6,271.4 115.7,269.8 120.8,268.1 125.9,266.5 131.0,264.9 136.1,263.3 141.2,261.6 146.3,260.0 151.4,258.4 156.5,256.9 161.6,255.3 166.7,253.7 171.8,252.1 176.9,250.5 182.0,249.0 187.1,247.4 192.2,245.8 197.3,244.3 202.4,242.7 207.5,241.2 212.6,239.6 217.7,238.1 222.8,236.5 227.9,235.0 233.0,233.4 238.1,231.9 243.2,230.4 248.3,228.8 253.4,227.3 258.5,225.8 263.6,224.3 268.7,222.7 273.8,221.2 278.9,219.7 284.0,218.2 289.1,216.7 294.2,215.2 299.3,213.6 304.4,212.1 309.5,210.6 314.6,209.1 319.7,207.6 324.8,206.1 329.9,204.6 335.0,203.1 340.1,201.6 345.2,200.1 350.3,198.6 355.4,197.1 360.5,195.6 365.6,194.1 370.7,192.6 375.8,191.1 380.9,189.6 386.0,188.1"/>
+<line x1="366.3" y1="92" x2="366.3" y2="300" stroke="#7c3aed" stroke-width="1.4" stroke-dasharray="4,3"/>
+<text x="362.3" y="104" text-anchor="end" font-size="9" font-weight="700" fill="#7c3aed">41M digits</text>
+<text x="187.1" y="140.1" font-size="9.5" font-weight="700" fill="#dc2626">Schoolbook O(n&#178;)</text>
+<text x="207.5" y="179.7" font-size="9.5" font-weight="700" fill="#d97706">Karatsuba O(n^1.585)</text>
+<text x="212.6" y="251.8" font-size="9.5" font-weight="700" fill="#2563eb">FFT / IBDWT O(n log n)</text>
+<text x="233.0" y="334" text-anchor="middle" class="sm">Number of decimal digits (n)</text>
+<text x="19" y="184.0" text-anchor="middle" class="sm" transform="rotate(-90 19 184.0)">Scalar operations per squaring</text>
+<rect x="424" y="68" width="312" height="268" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="580.0" y="90" text-anchor="middle" class="sub">Inside One IBDWT Squaring Step</text>
+<rect x="438" y="102" width="284" height="36" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4"/>
+<text x="448" y="117" font-size="10" font-weight="700" fill="#2563eb">1. Irrational-Base Weighting</text>
+<text x="448" y="131" font-size="9" fill="#475569">Pack p bits into N words; multiply by 2^(ceil(jp/N) &#8722; jp/N)</text>
+<line x1="580.0" y1="138" x2="580.0" y2="146" stroke="#475569" stroke-width="1.5" marker-end="url(#arrowSlate)"/>
+<rect x="438" y="147" width="284" height="36" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="448" y="162" font-size="10" font-weight="700" fill="#7c3aed">2. Forward FFT (Length N)</text>
+<text x="448" y="176" font-size="9" fill="#475569">Convert N time-domain digits into frequency spectrum</text>
+<line x1="580.0" y1="183" x2="580.0" y2="191" stroke="#475569" stroke-width="1.5" marker-end="url(#arrowSlate)"/>
+<rect x="438" y="192" width="284" height="36" rx="5" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.4"/>
+<text x="448" y="207" font-size="10" font-weight="700" fill="#16a34a">3. Pointwise Square</text>
+<text x="448" y="221" font-size="9" fill="#475569">Square each frequency bin independently: X[k] &#8592; X[k]&#178;</text>
+<line x1="580.0" y1="228" x2="580.0" y2="236" stroke="#475569" stroke-width="1.5" marker-end="url(#arrowSlate)"/>
+<rect x="438" y="237" width="284" height="36" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.4"/>
+<text x="448" y="252" font-size="10" font-weight="700" fill="#d97706">4. Inverse FFT + Unweight</text>
+<text x="448" y="266" font-size="9" fill="#475569">Cyclic convolution auto-wraps mod (2^p &#8722; 1) for free!</text>
+<line x1="580.0" y1="273" x2="580.0" y2="281" stroke="#475569" stroke-width="1.5" marker-end="url(#arrowSlate)"/>
+<rect x="438" y="282" width="284" height="36" rx="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.4"/>
+<text x="448" y="297" font-size="10" font-weight="700" fill="#0f172a">5. Round &amp; Carry Propagate</text>
+<text x="448" y="311" font-size="9" fill="#475569">Check max round-off error (&lt; 0.4), release carries, &#8722;2</text>
+</svg>
